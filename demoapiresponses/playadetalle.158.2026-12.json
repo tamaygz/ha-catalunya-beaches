@@ -1,0 +1,1324 @@
+{
+    "error": false,
+    "items": {
+        "playa": {
+            "existe": "S",
+            "id": 158,
+            "costa": 2,
+            "municipio": "Barcelona",
+            "nombre": "Platja de la Barceloneta",
+            "descriptionToast": "S'han detectat espècies de meduses a l'aigua.",
+            "pdf": {
+                "pdf_analisis": "https://info.aca.gencat.cat/ca/aca/informacio/platgescat/qualitat/",
+                "pdf_perfil_bany": "https://info.aca.gencat.cat/ca/aca/informacio/platgescat/perfils-platges/08019I.pdf",
+                "nom_platja": "Platja de la Barceloneta"
+            },
+            "periodosAnalisis": [
+                {
+                    "anyo": 2026,
+                    "datainici": "01/06/2026",
+                    "datafi": "14/06/2026"
+                },
+                {
+                    "anyo": 2026,
+                    "datainici": "15/06/2026",
+                    "datafi": "28/06/2026"
+                },
+                {
+                    "anyo": 2026,
+                    "datainici": "29/06/2026",
+                    "datafi": "12/07/2026"
+                },
+                {
+                    "anyo": 2026,
+                    "datainici": "13/07/2026",
+                    "datafi": "26/07/2026"
+                },
+                {
+                    "anyo": 2026,
+                    "datainici": "27/07/2026",
+                    "datafi": "09/08/2026"
+                },
+                {
+                    "anyo": 2026,
+                    "datainici": "10/08/2026",
+                    "datafi": "23/08/2026"
+                },
+                {
+                    "anyo": 2026,
+                    "datainici": "24/08/2026",
+                    "datafi": "30/08/2026"
+                },
+                {
+                    "anyo": 2026,
+                    "datainici": "31/08/2026",
+                    "datafi": "13/09/2026"
+                },
+                {
+                    "anyo": 2026,
+                    "datainici": "14/09/2026",
+                    "datafi": "30/09/2026"
+                }
+            ],
+            "imatgesPlatja": [
+                {
+                    "id": 158,
+                    "url": "B40005_Barcelona_Barceloneta_general.jpg",
+                    "orden": 0
+                },
+                {
+                    "id": 448,
+                    "url": "B40005_Barcelona_Barceloneta1.jpg",
+                    "orden": 1
+                },
+                {
+                    "id": 730,
+                    "url": "B40005_Barcelona_Barceloneta2.jpg",
+                    "orden": 2
+                },
+                {
+                    "id": 977,
+                    "url": "B40005_Barcelona_Barceloneta3.jpg",
+                    "orden": 3
+                }
+            ],
+            "coordenadasPC": [
+                {
+                    "id": "08019I1",
+                    "nombrepunto": "Sud C. Andrea Dòria",
+                    "coordenadax": 2.1943075589302,
+                    "coordenaday": 41.380574709835
+                }
+            ],
+            "tablaAnalisis": [
+                {
+                    "playa_id": 158,
+                    "datos": [
+                        {
+                            "id_resultado": 102876,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2022-06-13 08:06:00",
+                            "temperaturaagua": "21.5",
+                            "ef": "53",
+                            "ec": "42",
+                            "codigoestado": "_AA_",
+                            "anyo": 2022,
+                            "calidadsanitaria": "9",
+                            "semana": 1,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 103294,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2022-06-27 07:33:00",
+                            "temperaturaagua": "24.2",
+                            "ef": "10",
+                            "ec": "20",
+                            "codigoestado": "_AA_",
+                            "anyo": 2022,
+                            "calidadsanitaria": "9",
+                            "semana": 2,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 103728,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2022-07-11 07:32:00",
+                            "temperaturaagua": "23.5",
+                            "ef": "20",
+                            "ec": "164",
+                            "codigoestado": "_AA_",
+                            "anyo": 2022,
+                            "calidadsanitaria": "9",
+                            "semana": 3,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 103857,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2022-07-18 07:33:00",
+                            "temperaturaagua": "25.2",
+                            "ef": "10",
+                            "ec": "10",
+                            "codigoestado": "_AA_",
+                            "anyo": 2022,
+                            "calidadsanitaria": "9",
+                            "semana": 4,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 104219,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2022-07-25 07:27:00",
+                            "temperaturaagua": "25",
+                            "ef": "384",
+                            "ec": "10",
+                            "codigoestado": "_RQ_",
+                            "anyo": 2022,
+                            "calidadsanitaria": "6",
+                            "semana": 5,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_RQ_"
+                        },
+                        {
+                            "id_resultado": 104160,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2022-07-27 10:10:00",
+                            "temperaturaagua": "28.8",
+                            "ef": "20",
+                            "ec": "10",
+                            "codigoestado": "_AF_",
+                            "anyo": 2022,
+                            "calidadsanitaria": "9",
+                            "semana": 5,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 104383,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2022-07-28 11:40:00",
+                            "temperaturaagua": "27.5",
+                            "ef": "20",
+                            "ec": "75",
+                            "codigoestado": "_AA_",
+                            "anyo": 2022,
+                            "calidadsanitaria": "9",
+                            "semana": 5,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 104713,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2022-08-08 07:32:00",
+                            "temperaturaagua": "24.9",
+                            "ef": "10",
+                            "ec": "20",
+                            "codigoestado": "_AA_",
+                            "anyo": 2022,
+                            "calidadsanitaria": "9",
+                            "semana": 6,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 104890,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2022-08-22 07:36:00",
+                            "temperaturaagua": "25.2",
+                            "ef": "7270",
+                            "ec": "15531",
+                            "codigoestado": "_NR_",
+                            "anyo": 2022,
+                            "calidadsanitaria": "6",
+                            "semana": 7,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_NR_"
+                        },
+                        {
+                            "id_resultado": 104833,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2022-08-24 11:05:00",
+                            "temperaturaagua": "27.8",
+                            "ef": "959",
+                            "ec": "158",
+                            "codigoestado": "_RC_",
+                            "anyo": 2022,
+                            "calidadsanitaria": "6",
+                            "semana": 7,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_RC_"
+                        },
+                        {
+                            "id_resultado": 105143,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2022-08-25 09:55:00",
+                            "temperaturaagua": "27.6",
+                            "ef": "10",
+                            "ec": "111",
+                            "codigoestado": "_AA_",
+                            "anyo": 2022,
+                            "calidadsanitaria": "9",
+                            "semana": 7,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 105414,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2022-09-05 08:10:00",
+                            "temperaturaagua": "26.5",
+                            "ef": "99",
+                            "ec": "10",
+                            "codigoestado": "_AA_",
+                            "anyo": 2022,
+                            "calidadsanitaria": "9",
+                            "semana": 8,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 105626,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2022-09-20 07:43:00",
+                            "temperaturaagua": "25",
+                            "ef": "10",
+                            "ec": "10",
+                            "codigoestado": "_AA_",
+                            "anyo": 2022,
+                            "calidadsanitaria": "9",
+                            "semana": 9,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 106120,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2023-06-12 07:15:00",
+                            "temperaturaagua": "20.9",
+                            "ef": "10",
+                            "ec": "31",
+                            "codigoestado": "_AA_",
+                            "anyo": 2023,
+                            "calidadsanitaria": "9",
+                            "semana": 1,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 106506,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2023-06-26 07:48:00",
+                            "temperaturaagua": "24.2",
+                            "ef": "53",
+                            "ec": "64",
+                            "codigoestado": "_AA_",
+                            "anyo": 2023,
+                            "calidadsanitaria": "9",
+                            "semana": 2,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 106836,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2023-07-10 07:25:00",
+                            "temperaturaagua": "26.2",
+                            "ef": "10",
+                            "ec": "10",
+                            "codigoestado": "_AA_",
+                            "anyo": 2023,
+                            "calidadsanitaria": "9",
+                            "semana": 3,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 107143,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2023-07-17 07:23:00",
+                            "temperaturaagua": "26.7",
+                            "ef": "10",
+                            "ec": "10",
+                            "codigoestado": "_AA_",
+                            "anyo": 2023,
+                            "calidadsanitaria": "9",
+                            "semana": 4,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 107390,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2023-07-31 07:17:00",
+                            "temperaturaagua": "26.5",
+                            "ef": "10",
+                            "ec": "10",
+                            "codigoestado": "_AA_",
+                            "anyo": 2023,
+                            "calidadsanitaria": "9",
+                            "semana": 5,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 107782,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2023-08-07 07:17:00",
+                            "temperaturaagua": "24.9",
+                            "ef": "41",
+                            "ec": "10",
+                            "codigoestado": "_AA_",
+                            "anyo": 2023,
+                            "calidadsanitaria": "9",
+                            "semana": 6,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 108184,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2023-08-21 07:16:00",
+                            "temperaturaagua": "27.4",
+                            "ef": "53",
+                            "ec": "10",
+                            "codigoestado": "_AA_",
+                            "anyo": 2023,
+                            "calidadsanitaria": "9",
+                            "semana": 7,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 108512,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2023-09-04 07:46:00",
+                            "temperaturaagua": "26.3",
+                            "ef": "613",
+                            "ec": "134",
+                            "codigoestado": "_NR_",
+                            "anyo": 2023,
+                            "calidadsanitaria": "6",
+                            "semana": 8,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_NR_"
+                        },
+                        {
+                            "id_resultado": 108598,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2023-09-06 07:32:00",
+                            "temperaturaagua": "24.5",
+                            "ef": "41",
+                            "ec": "31",
+                            "codigoestado": "_AF_",
+                            "anyo": 2023,
+                            "calidadsanitaria": "9",
+                            "semana": 8,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 108789,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2023-09-07 09:30:00",
+                            "temperaturaagua": "24.9",
+                            "ef": "10",
+                            "ec": "20",
+                            "codigoestado": "_AA_",
+                            "anyo": 2023,
+                            "calidadsanitaria": "9",
+                            "semana": 8,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 109036,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2023-09-18 07:18:00",
+                            "temperaturaagua": "25.5",
+                            "ef": "20",
+                            "ec": "31",
+                            "codigoestado": "_AA_",
+                            "anyo": 2023,
+                            "calidadsanitaria": "9",
+                            "semana": 9,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 109485,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2024-06-03 10:50:00",
+                            "temperaturaagua": "21",
+                            "ef": "52",
+                            "ec": "109",
+                            "codigoestado": "_AA_",
+                            "anyo": 2024,
+                            "calidadsanitaria": "9",
+                            "semana": 1,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 109658,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2024-06-17 11:05:00",
+                            "temperaturaagua": "22.5",
+                            "ef": "10",
+                            "ec": "20",
+                            "codigoestado": "_AA_",
+                            "anyo": 2024,
+                            "calidadsanitaria": "9",
+                            "semana": 2,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 110129,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2024-07-01 10:48:00",
+                            "temperaturaagua": "24.5",
+                            "ef": "10",
+                            "ec": "10",
+                            "codigoestado": "_AA_",
+                            "anyo": 2024,
+                            "calidadsanitaria": "9",
+                            "semana": 3,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 110512,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2024-07-15 12:51:00",
+                            "temperaturaagua": "24.3",
+                            "ef": "10",
+                            "ec": "10",
+                            "codigoestado": "_AA_",
+                            "anyo": 2024,
+                            "calidadsanitaria": "9",
+                            "semana": 4,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 110781,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2024-07-29 10:45:00",
+                            "temperaturaagua": "25.5",
+                            "ef": "10",
+                            "ec": "10",
+                            "codigoestado": "_AA_",
+                            "anyo": 2024,
+                            "calidadsanitaria": "9",
+                            "semana": 5,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 111176,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2024-08-05 10:33:00",
+                            "temperaturaagua": "26.6",
+                            "ef": "10",
+                            "ec": "53",
+                            "codigoestado": "_AA_",
+                            "anyo": 2024,
+                            "calidadsanitaria": "9",
+                            "semana": 6,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 111647,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2024-08-19 11:34:00",
+                            "temperaturaagua": "25.6",
+                            "ef": "97",
+                            "ec": "20",
+                            "codigoestado": "_AA_",
+                            "anyo": 2024,
+                            "calidadsanitaria": "9",
+                            "semana": 7,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 111852,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2024-09-02 11:45:00",
+                            "temperaturaagua": "27.3",
+                            "ef": "10",
+                            "ec": "10",
+                            "codigoestado": "_AA_",
+                            "anyo": 2024,
+                            "calidadsanitaria": "9",
+                            "semana": 8,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 112382,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2024-09-16 10:35:00",
+                            "temperaturaagua": "27.4",
+                            "ef": "10",
+                            "ec": "10",
+                            "codigoestado": "_AA_",
+                            "anyo": 2024,
+                            "calidadsanitaria": "9",
+                            "semana": 9,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 117163,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2025-06-02 11:20:00",
+                            "temperaturaagua": "20.3",
+                            "ef": "53",
+                            "ec": "10",
+                            "codigoestado": "_AA_",
+                            "anyo": 2025,
+                            "calidadsanitaria": "9",
+                            "semana": 1,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 160563,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2025-06-16 11:00:00",
+                            "temperaturaagua": "25.5",
+                            "ef": "10",
+                            "ec": "10",
+                            "codigoestado": "_AA_",
+                            "anyo": 2025,
+                            "calidadsanitaria": "9",
+                            "semana": 2,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 160691,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2025-06-30 11:30:00",
+                            "temperaturaagua": "27.2",
+                            "ef": "10",
+                            "ec": "10",
+                            "codigoestado": "_AA_",
+                            "anyo": 2025,
+                            "calidadsanitaria": "9",
+                            "semana": 3,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 161072,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2025-07-14 07:33:00",
+                            "temperaturaagua": "26",
+                            "ef": "61",
+                            "ec": "97",
+                            "codigoestado": "_AA_",
+                            "anyo": 2025,
+                            "calidadsanitaria": "9",
+                            "semana": 4,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 161397,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2025-07-28 10:45:00",
+                            "temperaturaagua": "26.1",
+                            "ef": "368",
+                            "ec": "52",
+                            "codigoestado": "_NR_",
+                            "anyo": 2025,
+                            "calidadsanitaria": "6",
+                            "semana": 5,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_NR_"
+                        },
+                        {
+                            "id_resultado": 161436,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2025-07-30 08:40:00",
+                            "temperaturaagua": "25.5",
+                            "ef": "83",
+                            "ec": "30",
+                            "codigoestado": "_AF_",
+                            "anyo": 2025,
+                            "calidadsanitaria": "9",
+                            "semana": 5,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 161658,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2025-07-31 09:20:00",
+                            "temperaturaagua": "26.2",
+                            "ef": "51",
+                            "ec": "31",
+                            "codigoestado": "_AA_",
+                            "anyo": 2025,
+                            "calidadsanitaria": "9",
+                            "semana": 5,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 161731,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2025-08-04 10:45:00",
+                            "temperaturaagua": "27.3",
+                            "ef": "10",
+                            "ec": "20",
+                            "codigoestado": "_AA_",
+                            "anyo": 2025,
+                            "calidadsanitaria": "9",
+                            "semana": 6,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 162093,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2025-08-18 07:25:00",
+                            "temperaturaagua": "26.2",
+                            "ef": "64",
+                            "ec": "75",
+                            "codigoestado": "_AA_",
+                            "anyo": 2025,
+                            "calidadsanitaria": "9",
+                            "semana": 7,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 162658,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2025-09-01 07:40:00",
+                            "temperaturaagua": "25.7",
+                            "ef": "121",
+                            "ec": "31",
+                            "codigoestado": "_AA_",
+                            "anyo": 2025,
+                            "calidadsanitaria": "8",
+                            "semana": 8,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_2_"
+                        },
+                        {
+                            "id_resultado": 162835,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2025-09-15 07:45:00",
+                            "temperaturaagua": "24.8",
+                            "ef": "20",
+                            "ec": "31",
+                            "codigoestado": "_AA_",
+                            "anyo": 2025,
+                            "calidadsanitaria": "9",
+                            "semana": 9,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        }
+                    ]
+                }
+            ],
+            "anyosTablaAnalisis": [
+                2025,
+                2024,
+                2023,
+                2022
+            ],
+            "tablaAnalisisTemporadaCurso": [
+                {
+                    "playa_id": 158,
+                    "datos": [
+                        {
+                            "id_resultado": 163309,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2026-06-01 10:01:07",
+                            "temperaturaagua": "24.6",
+                            "ef": "288",
+                            "ec": "629",
+                            "codigoestado": "_AA_",
+                            "anyo": 2026,
+                            "calidadsanitaria": "6",
+                            "semana": 1,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_RQ_"
+                        },
+                        {
+                            "id_resultado": 163308,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2026-06-03 10:21:17",
+                            "temperaturaagua": "21.2",
+                            "ef": "10",
+                            "ec": "31",
+                            "codigoestado": "_AA_",
+                            "anyo": 2026,
+                            "calidadsanitaria": "9",
+                            "semana": 1,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 163310,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2026-06-04 13:50:59",
+                            "temperaturaagua": "18",
+                            "ef": "31",
+                            "ec": "10",
+                            "codigoestado": "_AA_",
+                            "anyo": 2026,
+                            "calidadsanitaria": "9",
+                            "semana": 1,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 163622,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2026-06-15 07:43:30",
+                            "temperaturaagua": "25.3",
+                            "ef": "10",
+                            "ec": "10",
+                            "codigoestado": "_AA_",
+                            "anyo": 2026,
+                            "calidadsanitaria": "9",
+                            "semana": 2,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 163952,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2026-06-29 10:21:00",
+                            "temperaturaagua": "27.9",
+                            "ef": "10",
+                            "ec": "10",
+                            "codigoestado": "_AA_",
+                            "anyo": 2026,
+                            "calidadsanitaria": "9",
+                            "semana": 3,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 164295,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2026-07-13 09:26:14",
+                            "temperaturaagua": "28.5",
+                            "ef": "10",
+                            "ec": "10",
+                            "codigoestado": "_AA_",
+                            "anyo": 2026,
+                            "calidadsanitaria": "9",
+                            "semana": 4,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 164591,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2026-07-27 08:39:11",
+                            "temperaturaagua": "28.4",
+                            "ef": "10",
+                            "ec": "10",
+                            "codigoestado": "_AA_",
+                            "anyo": 2026,
+                            "calidadsanitaria": "9",
+                            "semana": 5,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 164860,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2026-08-10 10:35:01",
+                            "temperaturaagua": "29.8",
+                            "ef": "10",
+                            "ec": "31",
+                            "codigoestado": "_AA_",
+                            "anyo": 2026,
+                            "calidadsanitaria": "9",
+                            "semana": 6,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 165202,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2026-08-24 08:51:36",
+                            "temperaturaagua": "30",
+                            "ef": "41",
+                            "ec": "583",
+                            "codigoestado": "_AA_",
+                            "anyo": 2026,
+                            "calidadsanitaria": "6",
+                            "semana": 7,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_RQ_"
+                        },
+                        {
+                            "id_resultado": 165007,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2026-08-26 10:01:45",
+                            "temperaturaagua": "27.2",
+                            "ef": "10",
+                            "ec": "10",
+                            "codigoestado": "_AA_",
+                            "anyo": 2026,
+                            "calidadsanitaria": "9",
+                            "semana": 7,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 165271,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2026-08-27 14:23:23",
+                            "temperaturaagua": "28.7",
+                            "ef": "41",
+                            "ec": "20",
+                            "codigoestado": "_AA_",
+                            "anyo": 2026,
+                            "calidadsanitaria": "9",
+                            "semana": 7,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 165359,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2026-08-31 13:15:39",
+                            "temperaturaagua": "30",
+                            "ef": "31",
+                            "ec": "148",
+                            "codigoestado": "_AA_",
+                            "anyo": 2026,
+                            "calidadsanitaria": "9",
+                            "semana": 8,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        },
+                        {
+                            "id_resultado": 165767,
+                            "id_punto": "08019I1",
+                            "nombrepunto": "Sud C. Andrea Dòria",
+                            "fechadato": "2026-09-14 13:07:27",
+                            "temperaturaagua": "26",
+                            "ef": "20",
+                            "ec": "20",
+                            "codigoestado": "_AA_",
+                            "anyo": 2026,
+                            "calidadsanitaria": "9",
+                            "semana": 9,
+                            "playa_id": 158,
+                            "codigoestado_valor": "_CM_3_"
+                        }
+                    ]
+                }
+            ],
+            "informacioData": [
+                {
+                    "id": 19,
+                    "titulo": "La qualitat de l'aigua de bany",
+                    "fechaModificacion": {
+                        "date": "2026-10-20 10:10:12.000000",
+                        "timezone_type": 3,
+                        "timezone": "UTC"
+                    },
+                    "temp_leer": 2,
+                    "icono": "card-img2.jpg",
+                    "categoria_trad": "_AGUA_",
+                    "categoria": "_AGUA_",
+                    "contenido": "",
+                    "resum": ""
+                },
+                {
+                    "id": 26,
+                    "titulo": "Avisos de precaució per incidència",
+                    "fechaModificacion": {
+                        "date": "2026-10-20 08:36:54.000000",
+                        "timezone_type": 3,
+                        "timezone": "UTC"
+                    },
+                    "temp_leer": 1,
+                    "icono": "card-img2.jpg",
+                    "categoria_trad": "_AGUA_",
+                    "categoria": "_AGUA_",
+                    "contenido": "",
+                    "resum": ""
+                },
+                {
+                    "id": 824,
+                    "titulo": "Butlletins informatius",
+                    "fechaModificacion": {
+                        "date": "2026-10-20 08:36:43.000000",
+                        "timezone_type": 3,
+                        "timezone": "UTC"
+                    },
+                    "temp_leer": 1,
+                    "icono": null,
+                    "categoria_trad": "_AGUA_",
+                    "categoria": "_AGUA_",
+                    "contenido": "",
+                    "resum": ""
+                },
+                {
+                    "id": 24,
+                    "titulo": "Seguretat personal i cura de l'entorn",
+                    "fechaModificacion": {
+                        "date": "2026-10-20 08:22:04.000000",
+                        "timezone_type": 3,
+                        "timezone": "UTC"
+                    },
+                    "temp_leer": 1,
+                    "icono": null,
+                    "categoria_trad": "_AGUA_",
+                    "categoria": "_AGUA_",
+                    "contenido": "",
+                    "resum": ""
+                },
+                {
+                    "id": 25,
+                    "titulo": "Avisos de precaució per pluges",
+                    "fechaModificacion": {
+                        "date": "2026-10-20 08:20:05.000000",
+                        "timezone_type": 3,
+                        "timezone": "UTC"
+                    },
+                    "temp_leer": 1,
+                    "icono": "card-img2.jpg",
+                    "categoria_trad": "_AGUA_",
+                    "categoria": "_AGUA_",
+                    "contenido": "",
+                    "resum": ""
+                },
+                {
+                    "id": 23,
+                    "titulo": "Prevenció i tractament de picades",
+                    "fechaModificacion": {
+                        "date": "2026-10-19 13:48:38.000000",
+                        "timezone_type": 3,
+                        "timezone": "UTC"
+                    },
+                    "temp_leer": 1,
+                    "icono": null,
+                    "categoria_trad": "_AGUA_",
+                    "categoria": "_AGUA_",
+                    "contenido": "",
+                    "resum": ""
+                },
+                {
+                    "id": 20,
+                    "titulo": "Fenòmens naturals més freqüents a les platges",
+                    "fechaModificacion": {
+                        "date": "2026-10-16 02:31:55.000000",
+                        "timezone_type": 3,
+                        "timezone": "UTC"
+                    },
+                    "temp_leer": 4,
+                    "icono": null,
+                    "categoria_trad": "_AGUA_",
+                    "categoria": "_AGUA_",
+                    "contenido": "",
+                    "resum": ""
+                },
+                {
+                    "id": 22,
+                    "titulo": "Recomanacions en cas de pluja",
+                    "fechaModificacion": {
+                        "date": "2026-10-13 09:08:30.000000",
+                        "timezone_type": 3,
+                        "timezone": "UTC"
+                    },
+                    "temp_leer": 1,
+                    "icono": null,
+                    "categoria_trad": "_AGUA_",
+                    "categoria": "_AGUA_",
+                    "contenido": "",
+                    "resum": ""
+                },
+                {
+                    "id": 21,
+                    "titulo": "Les meduses",
+                    "fechaModificacion": {
+                        "date": "2026-10-13 09:05:17.000000",
+                        "timezone_type": 3,
+                        "timezone": "UTC"
+                    },
+                    "temp_leer": 2,
+                    "icono": "card-img2.jpg",
+                    "categoria_trad": "_AGUA_",
+                    "categoria": "_AGUA_",
+                    "contenido": "",
+                    "resum": ""
+                }
+            ],
+            "descripcioPlatja": "És una de les platges més antigues i amb més tradició de la ciutat, una de les preferides pels estrangers, els esplais i escoles, que hi van sovint a fer activitats. D'esquena al mar hi ha uns porxos on se situa l'Espai del Mar, un equipament d'educació ambiental destinat a facilitar l'accés a la platja i al medi marí i a promoure l'educació ambiental al voltant del litoral, mitjançant el foment de la pràctica inclusiva de l'esport i el lleure. La platja de la Barceloneta limita al nord-est, amb l'espigó del Gas, que la separa de la platja del Somorrostro i al sud-oest, amb la platja de Sant Miquel. Destaca la proximitat del Port Olímpic i el Port de Barcelona. ",
+            "playascercanas": [
+                {
+                    "id": 159,
+                    "nombre": "Platja de Sant Miquel",
+                    "costaid": 2,
+                    "descripcion": "Està situada entre les platges de Sant Sebastià i a Barceloneta. l'origen del seu nom és la propera església del barri de la Barceloneta (Sant Miquel del Port). Situada a tocar de la plaça del Mar, és un dels punts més concorreguts del litoral barceloní.",
+                    "distancia": 0.39,
+                    "favorita": false,
+                    "imagen_url": "B40105_Barcelona_SantMiquel_general.jpg",
+                    "costa": "Costa Barcelona Nord"
+                },
+                {
+                    "id": 157,
+                    "nombre": "Platja del Somorrostro",
+                    "costaid": 2,
+                    "descripcion": "Es pot dir que aquesta platja encarna, entre altres valors, la recuperació de la memòria històrica. Fa anys, aquest tram del litoral, juntament amb una part de la platja de la Barceloneta i les platges de Nova Icària i Bogatell, va acollir el barri de barraques de Somorrostro. Actualment és una de les platges més emblemàtiques de la ciutat, una de les preferides pels estrangers, els esplais i les escoles, que hi van sovint a fer activitats. Al nord-est, la platja limita amb el port Olímpic, que la separa de la platja de la Nova Icària i al sud-oest, amb l'espigó del Gas, que la separa de la platja de la Barceloneta. Destaca també la seva proximitat amb el port Olímpic i el Port de Barcelona.   ",
+                    "distancia": 0.42,
+                    "favorita": false,
+                    "imagen_url": "B39952_Barcelona_Somorrostro_general.jpg",
+                    "costa": "Costa Barcelona Nord"
+                },
+                {
+                    "id": 160,
+                    "nombre": "Platja de Sant Sebastià",
+                    "costaid": 2,
+                    "descripcion": "Està considerada una de les platges més antigues i de major tradició, juntament amb la platja del Somorrostro i de la Barceloneta, amb clubs esportius de gran rellevància a la ciutat per les seves activitats relacionades amb el mar. Destaca la proximitat de dos ports importants de la ciutat: el Port Olímpic i el Port de Barcelona. Pel seu extrem nord-est, la platja limita amb la platja de Sant Miquel, i pel seu extrem sud-oest, amb el Port de Barcelona. ",
+                    "distancia": 0.84,
+                    "favorita": false,
+                    "imagen_url": "B40105_Barcelona_SantSebastia_general.jpg",
+                    "costa": "Costa Barcelona Nord"
+                }
+            ],
+            "tablaValoracionPlaya": [
+                {
+                    "anyo": 2026,
+                    "calidadcontroladadesde": 1991,
+                    "traduccion": "Excel·lent"
+                },
+                {
+                    "anyo": 2025,
+                    "calidadcontroladadesde": 1991,
+                    "traduccion": "Bona"
+                },
+                {
+                    "anyo": 2024,
+                    "calidadcontroladadesde": 1991,
+                    "traduccion": "Excel·lent"
+                },
+                {
+                    "anyo": 2023,
+                    "calidadcontroladadesde": 1991,
+                    "traduccion": "Bona"
+                },
+                {
+                    "anyo": 2022,
+                    "calidadcontroladadesde": 1991,
+                    "traduccion": "Bona"
+                },
+                {
+                    "anyo": 2021,
+                    "calidadcontroladadesde": 1991,
+                    "traduccion": "Bona"
+                },
+                {
+                    "anyo": 2020,
+                    "calidadcontroladadesde": 1991,
+                    "traduccion": "Bona"
+                },
+                {
+                    "anyo": 2019,
+                    "calidadcontroladadesde": 1991,
+                    "traduccion": "Bona"
+                },
+                {
+                    "anyo": 2018,
+                    "calidadcontroladadesde": 1991,
+                    "traduccion": "Excel·lent"
+                },
+                {
+                    "anyo": 2017,
+                    "calidadcontroladadesde": 1991,
+                    "traduccion": "Bona"
+                },
+                {
+                    "anyo": 2016,
+                    "calidadcontroladadesde": 1991,
+                    "traduccion": "Excel·lent"
+                },
+                {
+                    "anyo": 2015,
+                    "calidadcontroladadesde": 1991,
+                    "traduccion": "Excel·lent"
+                },
+                {
+                    "anyo": 2014,
+                    "calidadcontroladadesde": 1991,
+                    "traduccion": "Bona"
+                },
+                {
+                    "anyo": 2013,
+                    "calidadcontroladadesde": 1991,
+                    "traduccion": "Excel·lent"
+                },
+                {
+                    "anyo": 2012,
+                    "calidadcontroladadesde": 1991,
+                    "traduccion": "Excel·lent"
+                },
+                {
+                    "anyo": 2011,
+                    "calidadcontroladadesde": 1991,
+                    "traduccion": "Excel·lent"
+                },
+                {
+                    "anyo": 2010,
+                    "calidadcontroladadesde": 1991,
+                    "traduccion": "Excel·lent"
+                },
+                {
+                    "anyo": 2009,
+                    "calidadcontroladadesde": 1991,
+                    "traduccion": "Excel·lent"
+                },
+                {
+                    "anyo": 2008,
+                    "calidadcontroladadesde": 1991,
+                    "traduccion": "Excel·lent"
+                }
+            ],
+            "calidadcontroladadesde": 1991,
+            "caracteristicasFisicas": {
+                "tipoplaya": "Platja",
+                "tipoarena": "Mitjana",
+                "entorno": "Urbà",
+                "pendienteentradaagua": "Fort",
+                "orientacion": "S-SE",
+                "longitud": "500",
+                "anchuramedia": "40",
+                "paseomaritimo": "Sí",
+                "caminoronda": "No",
+                "socorrismo": "Sí"
+            },
+            "caracteristicasAmbientales": {
+                "riesgoalteracioncalidadporlluvias": "Alt",
+                "riesgoproliferacionfitoplacton": "Baix",
+                "temperaturamediaaguajunio": "21",
+                "temperaturamediaaguajulio": "23.8",
+                "temperaturamediaaguaagosto": "24",
+                "temperaturamediaaguaseptiembre": "23.4"
+            }
+        },
+        "medusas": {
+            "icono": "icono_-32(46).png",
+            "peligrosidadTrad": "Fora de temporada",
+            "peligrosidadEtiqueta": "_FORA_DE_TEMPORADA_",
+            "fechaModificacion": {
+                "date": "2026-10-07 13:41:13.000000",
+                "timezone_type": 3,
+                "timezone": "UTC"
+            },
+            "llistatMeduses": []
+        },
+        "calidadPlaya": {
+            "estado_etiqueta": "_FORA_DE_TEMPORADA_",
+            "estado": "Fora de temporada",
+            "estado_info_etiqueta": "_FORA_DE_TEMPORADA_",
+            "estado_info": "Fora de temporada",
+            "a_destacar_etiqueta": null,
+            "a_destacar": null,
+            "altres_afeccions": null,
+            "timestamp_calidad": {
+                "date": "2026-09-25 17:01:17.000000",
+                "timezone_type": 3,
+                "timezone": "UTC"
+            },
+            "icono": "fora-temporada.png"
+        },
+        "estadoPlaya": {
+            "temperatura": 17.1,
+            "fecha": "22/10/2026",
+            "hora": "18:00",
+            "timestampPre": {
+                "date": "2026-10-22 16:01:35.000000",
+                "timezone_type": 3,
+                "timezone": "UTC"
+            },
+            "etiquetaCielo": "_4_",
+            "iconoCielo": "icono_2-48(1).png",
+            "temperaturaAgua": 24.2,
+            "timestampAgua": {
+                "date": "2026-10-07 12:05:00.000000",
+                "timezone_type": 3,
+                "timezone": "UTC"
+            },
+            "traduccionCielo": "Cobert"
+        },
+        "estadoMar": {
+            "alturaolas": 0.3,
+            "direccionolas": 311.6,
+            "velocidadviento": 1.7,
+            "direccionviento": 236.7,
+            "uvminimo": "0",
+            "uvmaximo": "0",
+            "uv_max_literal": "Baix",
+            "uv_min_literal": "Baix"
+        },
+        "foraTemporada": true,
+        "iconos": {
+            "estat_aigua_noinfo": "fora-temporada.png",
+            "estat_aigua_bona": "bonescondicions-mapa.png",
+            "estat_aigua_precauci": "precaucio-mapa.png",
+            "meduses_sense_presencia": "icono_-43.png",
+            "meduses_sense_perill": "icono_-44.png",
+            "meduses_amb_perill": "icono_-45.png",
+            "meduses_molt_perill": "icono_-46.png",
+            "meduses_noinfo": "icono_-32(46).png"
+        }
+    }
+}
