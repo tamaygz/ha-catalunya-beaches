@@ -165,13 +165,9 @@ async def async_setup_entry(
         if hass.is_running:
             hass.async_create_task(_do_register())
         else:
-            def _schedule_register(_event: object) -> None:
-                hass.add_job(_do_register)
-
-            hass.bus.async_listen_once(
-                EVENT_HOMEASSISTANT_STARTED,
-                _schedule_register,
-            )
+            # Coroutine listeners run on the event loop; a plain sync listener
+            # would be dispatched to an executor thread (root cause of #52).
+            hass.bus.async_listen_once(EVENT_HOMEASSISTANT_STARTED, _do_register)
 
     return True
 
